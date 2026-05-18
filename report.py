@@ -44,4 +44,4 @@ def generate_markdown_report(results: dict, output_path: str) -> None:
     with open(output_path, "w", encoding="utf-8") as f:
         f.write("\n".join(lines))
 
-    print(f"レポート生成完了 → {output_path}")
+    print(f"报告已生成 → {output_path}")
