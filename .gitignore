@@ -1,0 +1,15 @@
+# API keys - never commit
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Generated output (optional: remove this line if you want to include sample report)
+output/
